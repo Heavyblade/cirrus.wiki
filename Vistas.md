@@ -66,3 +66,15 @@ Codigo HTML del template:
 En este caso la salida del controlador "{pedidos: resultado}", le será entregada al template para ser procesada y como puede verse se usa la sintaxys {{}} propia de handlebars para iterar por el contenido que hay en el elemento "pedidos":
 
 ![handlebard](https://s3.amazonaws.com/cirrusjsassets/handlebars.png)
+
+## Layouts
+
+Los layouts permite reutilizar el marco general tu aplicación web de tal forma que se mantenga el mismo contenido en las barras de menú, barras laterales, footers, funcionalidades globales, etc. de esta forma el contenido proveniente del renderizado de la acción en particular será insertado dentro del layout:
+
+#### instrucciones:
+
+por defecto el layout a utilizar será el "layouts/applicaiton" pero puede especificarse otro identificando en el return de la acción del controllador el key layout: "otro", asi las posibilidades son:
+
+1) por defecto => se renderiza el layout que hay en "layouts/application"
+2) personalizado => renderiza el layout que haya en "layouts/tu_layout", return({layout: "tu_layout"})
+3) sin layout => se renderiza la salida html del controllador sin layout, return({layout: false})
