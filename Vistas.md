@@ -15,7 +15,7 @@ Las vistas corresponde a archivos html asociados con acciones de controladores o
    * javascripts
     * javascript.js
 
-## Convenciónes:
+### Convenciónes:
 
 1) dentro de views se almacenará una carpeta por cada controlador y dentro de esta carpeta un item por cada acción
 
