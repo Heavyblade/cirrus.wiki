@@ -75,6 +75,6 @@ Los layouts permite reutilizar el marco general tu aplicación web de tal forma 
 
 por defecto el layout a utilizar será el "layouts/applicaiton" pero puede especificarse otro identificando en el return de la acción del controllador el key layout: "otro", asi las posibilidades son:
 
-1) por defecto => se renderiza el layout que hay en "layouts/application"
-2) personalizado => renderiza el layout que haya en "layouts/tu_layout", return({layout: "tu_layout"})
-3) sin layout => se renderiza la salida html del controllador sin layout, return({layout: false})
+1. Por defecto => se renderiza el layout que hay en "layouts/application"
+2. Personalizado => renderiza el layout que haya en "layouts/tu_layout", return({layout: "tu_layout"})
+3. Sin layout => se renderiza la salida html del controllador sin layout, return({layout: false})
