@@ -90,10 +90,3 @@ Dispones además dentro de la suite de Jasmine.js de un apartado donde puedes te
 Cirrus.js es liberado bajo las directivas de la licencia MIT
 
 * http://www.opensource.org/licenses/MIT
-
-
-
-### Posibles errores
- - Request mal formado, como responder ?
- - sin formato en el header pero si en file_name y que corresponda
- - responder a formato con o sin punto
