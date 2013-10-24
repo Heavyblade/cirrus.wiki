@@ -47,11 +47,3 @@ Una vez hayas escrito variables de sessión atra vez de la cookie podrás accede
 		}
 	}
 ```
-
-## FAQ's
-
-### Como añado funcionalidades HTML + Javascript dentro de mi app v7 ?
-
-Puedes crear funcionalidades que se alimenten de la data de tu vServer con solo HTML + Js atacando directamente el vServer sin un servidor http standar en el medio y para ello Cirrus.js esta habilitada para peticiones JSONP para evitar la restricción que tienen los navegadores para "cross domain requests".
-
-* http://www.funcion13.com/2012/04/12/como-realizar-peticiones-ajax-cross-domain-jsonp-jquery/
