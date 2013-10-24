@@ -15,6 +15,17 @@ Las vistas corresponde a archivos html asociados con acciones de controladores o
    * javascripts
     * javascript.js
 
+## Convenciónes:
+
+1) dentro de views se almacenará una carpeta por cada controlador y dentro de esta carpeta un item por cada acción
+
+2) dentro de la carpeta layout iran aquellos archivos html que servirán como layouts, los cuales tendrán como punto de inserción el texto "#yield"
+
+3) dentro de la carpeta "públic" se almacenan los archivos css y javascript que será servidos directamente sin necesidad de pasar por todo el esquema de rutas y controllers, simplemente se accede:
+
+   * /public/javascripts/archivo.js
+   * /public/css/archivo.css
+
 en el caso de la app de Demo vPedidos se vé asi:
 
 ![tree](https://s3.amazonaws.com/cirrusjsassets/tree.png)
