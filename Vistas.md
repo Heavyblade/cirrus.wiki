@@ -50,4 +50,7 @@ wApp.pedidosController = {
 
 Codigo HTML del template:
 
+En este caso la salida del controlador "{pedidos: resultado}", le será entregada al template para ser procesada y como puede verse se usa la sintaxys {{}} propia de handlebars para iterar por el contenido que hay en el elemento "pedidos":
+
+
 ![handlebard](https://s3.amazonaws.com/cirrusjsassets/handlebars.png)
