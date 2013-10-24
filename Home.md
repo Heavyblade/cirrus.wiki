@@ -6,6 +6,8 @@ Cirrus.js es una implementación en JavaScript del protocolo HTTP corriendo dire
 
 * [Router](https://github.com/Heavyblade/cirrus/wiki/Router)
 * [Vistas](https://github.com/Heavyblade/cirrus/wiki/Vistas)
+* [Controllers](https://github.com/Heavyblade/cirrus/wiki/controllers)
+* [Sessiones](https://github.com/Heavyblade/cirrus/wiki/sessiones-y-cookies)
 
 
 ### Para que se usa ?
