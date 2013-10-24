@@ -2,19 +2,6 @@
 
 Las vistas corresponde a archivos html asociados con acciones de controladores o archivos Javascript y Css,que siguen la siguiente estructura:
 
-* views
-  * controlador
-    * action_1
-    * action_2
-* layouts
-  * application
-  * another_layout
-* public
-   * css
-    * style.css
-   * javascripts
-    * javascript.js
-
 ### Convenciónes:
 
 1) dentro de views se almacenará una carpeta por cada controlador y dentro de esta carpeta un item por cada acción
