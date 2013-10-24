@@ -3,7 +3,10 @@
 Cirrus.js es una implementación en JavaScript del protocolo HTTP corriendo directamente sobre el objecto TCP/IP de Velneo V7, Que permite servir paginas HTML, JSON, Javascript y Css directamente desde una app Velneo v7.
 
 ### Indice
+
+* [Router](https://github.com/Heavyblade/cirrus/wiki/Router)
 * [Vistas](https://github.com/Heavyblade/cirrus/wiki/Vistas)
+
 
 ### Para que se usa ?
 
