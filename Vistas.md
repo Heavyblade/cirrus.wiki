@@ -20,3 +20,34 @@ en el caso de la app de Demo vPedidos se vé asi:
 ## Handlebars Templates:
 
 Como se puede ver en el modo de edición en el tipo de archivo existe el tipo "template", esto implica que al momento de leer el codigo html para servirlo en lugar de servirlo directamente será pre-procesado usando [Handlebars](http://handlebarsjs.com/) lo que permite inducir el response JSON que sale del return de los controllers y procesar el archivo html como una plantilla, haciendo entonces el contenido HTMl dinámico, ejemplo:
+
+Codigo Javascript del controller
+```javascript
+wApp.pedidosController = {
+	index: function(params) {
+		var registros = new VRegisterList(theRoot);
+		registros.setTable("3b3uk7ol.vcd/PEDIDOS");
+		registros.load("ID", [])
+		var resultado = []
+		var i = 100
+		var z = 0
+			
+		while(i--) {
+		  var record = registros.readAt(z)
+		  var a = record.fieldToDate("FECHA")
+		  var fecha = a.getFullYear() + "/" + (a.getMonth() + 1) + "/" + a.getDate()
+		  resultado.push({fecha: fecha, 
+				  valor: record.fieldToInt("TOTAL_PEDIDO"),
+				  cliente: record.readMaster("CLIENTES").fieldToString("NAME"),
+				  id: record.fieldToInt("ID")
+				})
+		    z += 1
+		}
+			
+		return({pedidos: resultado})
+}
+```
+
+Codigo HTML del template:
+
+![handlebard](https://s3.amazonaws.com/cirrusjsassets/handlebars.png)
