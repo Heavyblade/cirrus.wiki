@@ -29,10 +29,8 @@ wApp.pedidosController = {
 		registros.setTable("3b3uk7ol.vcd/PEDIDOS");
 		registros.load("ID", [])
 		var resultado = []
-		var i = 100
-		var z = 0
 			
-		while(i--) {
+		for(i=0; i < 100; i++) {
 		  var record = registros.readAt(z)
 		  var a = record.fieldToDate("FECHA")
 		  var fecha = a.getFullYear() + "/" + (a.getMonth() + 1) + "/" + a.getDate()
@@ -41,7 +39,7 @@ wApp.pedidosController = {
 				  cliente: record.readMaster("CLIENTES").fieldToString("NAME"),
 				  id: record.fieldToInt("ID")
 				})
-		    z += 1
+
 		}
 			
 		return({pedidos: resultado})
