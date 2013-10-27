@@ -4,6 +4,10 @@ Para optimizar el performance http y poder construir una webApp razonablemente r
 * HTML, Js y Css desde tablas en Memoria: Para que la lectura de los templates desde disco no sea un obstáculo  los templates y assets se sirve desde una tabla en memoria que toma los contenidos en disco y los cachea.
 * Cirrus Workers: Es la posibilidad de levantar Cirrus.js en varios puertos al mismo tiempo y mediante un load balancer aumentar la capacidad de concurrencia.
 
+## Importancia del Front-End HTTP Server:
+
+Si bien Cirrus.js bien puede servir el HTML, JSON, js o CSS directamente, tanto por performance como por seguridad el mejor esquema es tener un web server como Apache o Nginx que le haga frente a internet, dado que estos web servers manejan mucho mejor la concurrencia, pueden mantener la conexiones por más tiempo, pueden usar gzip para enviar la data y otras muchas características.
+
 ## Cirrus.js vs vModApache:
 
 Lo primero sería indicar que ambos productos apuntan a scopes diferentes, Cirrus.js esta pensando para aplicaciones pequeñas o medianas, pues este server fue implementado con el objeto TCP de v7 que aunque muy funcional no tiene toda la flexibilidad necesaria para manejar concurrencia a alto nivel, así que Cirrus.js toma el enfoque de hacer fork, es decir, levantar varias veces el mismo procesos sobre varios puertos y con ello incrementar la capacidad de concurrencia.
@@ -45,5 +49,4 @@ vModApache por su parte además de ser una implementación nativa sobre el servi
 * No tiene acceso a cookies y sessiones.
 * Solo accesible para Niveles 3 o superior.
 * La edición del codigo HTML o JSON es tediosa por manejar composición de cadenas en los procesos.
-
 
