@@ -15,3 +15,17 @@ vModApache por su parte además de ser una implementación nativa sobre el servi
 ## Cirrus.js
 
 **Pros**:
+* Implementación de MVC, que permite estructurar mejor el código en cuento a los controladores y vistas, generando aplicaciones REST y API's de una forma más sencilla.
+* Router más flexible para definir estructuras REST y rutas como parámetros personalizados
+* Manejo de sesiones directamente directamente en los controladores.
+* Implementación de templates dinámicos usando Handlebars.
+* Cirrus.js workers atendiendo requests desde distintos puertos
+* Editor visual de código para las vistas sin necesidad de parsear cadenas de texto en procesos.
+* Muy buen rendimiento considerando el tipo de implementación.
+
+**Contras**
+* Proyecto Joven aún no tiene muchas implementaciones.
+* Solo podrá soportar HTTP 1.0, dado que las versiones 1.1 y superiores requieren de un uso más flexible y complejo del protoco TCP y el objeto no tiene dicha flexibilidad y probablemente no la tenga.
+* Al ser open-source su crecimiento y soporte depende del tiempo y voluntad de sus manteiners.
+
+
