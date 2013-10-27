@@ -6,9 +6,6 @@ Para optimizar el performance http y poder construir una webApp razonablemente r
 
 ## Importancia del Front-End HTTP Server:
 
-![Apache](http://kaleidos.net/files/images/apache318x260.png)
-![Nginx](http://wiki.nginx.org/local/nginx-logo.png)
-
 ![arquitectura](https://s3.amazonaws.com/cirrusjsassets/arquitectura.png)
 
 Si bien Cirrus.js bien puede servir el HTML, JSON, js o CSS directamente, tanto por performance como por seguridad el mejor esquema es tener un web server como Apache o Nginx que le haga frente a internet, dado que estos web servers manejan mucho mejor la concurrencia, pueden mantener la conexiones por más tiempo, pueden usar gzip para enviar la data y otras muchas características.
