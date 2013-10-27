@@ -1,5 +1,3 @@
-#### Definición de rutas:
-
 Las rutas son el intermediario entre las peticiones HTTP y la lógica de negocio que se encuentra en los controlladores de la aplicacción, añdiendo rutas al router de wApp crearas la vias entre las peticiones y tu código:
 
 
