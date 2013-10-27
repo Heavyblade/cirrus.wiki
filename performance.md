@@ -14,7 +14,7 @@ vModApache por su parte además de ser una implementación nativa sobre el servi
 
 ## Cirrus.js
 
-**Pros**:
+**Pros:**
 * Implementación de MVC, que permite estructurar mejor el código en cuento a los controladores y vistas, generando aplicaciones REST y API's de una forma más sencilla.
 * Router más flexible para definir estructuras REST y rutas como parámetros personalizados
 * Manejo de sesiones directamente directamente en los controladores.
@@ -22,10 +22,28 @@ vModApache por su parte además de ser una implementación nativa sobre el servi
 * Cirrus.js workers atendiendo requests desde distintos puertos
 * Editor visual de código para las vistas sin necesidad de parsear cadenas de texto en procesos.
 * Muy buen rendimiento considerando el tipo de implementación.
+* No consume licencias al vServer
 
-**Contras**
+**Contras:**
 * Proyecto Joven aún no tiene muchas implementaciones.
 * Solo podrá soportar HTTP 1.0, dado que las versiones 1.1 y superiores requieren de un uso más flexible y complejo del protoco TCP y el objeto no tiene dicha flexibilidad y probablemente no la tenga.
 * Al ser open-source su crecimiento y soporte depende del tiempo y voluntad de sus manteiners.
+
+## vModApache
+
+**Pros:**
+* Implemetación nativa sobre uno de los mejores web servers disponibles, por lo que aprovecha directamente sus funcionalidades y potencia.
+* Cache y refrescos terciarios, tal como lo menciona David Gutiérres en su charla (http://www.youtube.com/watch?v=fl2XXX97ahk), el vModApache tiene todas las virtudes de un vClient.
+* Accesso directo a procesos disponibles para web, sin necesidad de un router.
+* Altamente escalable por definición.
+* Soporte y crecimiento depende de una empresa, aunque se tiene que ser Nivel 3 o superior para usarlo, cuando se haga se tiene acceso a soporte y crecimiento de la herramienta dado que se paga por ella.
+
+**Contras:**
+* Accesso directo a procesos disponibles para web, al no haber un router o equivalente para proyectos grandes el mantenimiento de puntos de acceso puede ser complejo.
+* Aun tiene el label de "Beta".
+* Consume licencias adicionales del vServer y debe de ser detenido para que el vServer pueda actualizar instancias.
+* No tiene acceso a cookies y sessiones.
+* Solo accesible para Niveles 3 o superior.
+* La edición del codigo HTML o JSON es tediosa por manejar composición de cadenas en los procesos.
 
 
