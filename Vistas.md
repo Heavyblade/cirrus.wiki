@@ -86,3 +86,7 @@ Por defecto el layout a utilizar estará en "layouts/application" pero puede esp
 1. Por defecto => se renderiza el layout que hay en "layouts/application"
 2. Personalizado => renderiza el layout que haya en "layouts/tu_layout", return({layout: "tu_layout"})
 3. Sin layout => se renderiza la salida html del controllador sin layout, return({layout: false})
+
+### Renderizado:
+
+Cirrus.js almacena las vistas en la tabla Files de una forma estructurada pero para servirlos estos se pasan a una tabla en memoria con una estructura idéntica "Files_mem" desde donde serán leidas cada vez que se procese un request, esta tabla en memoria será llenada cada vez que inicie el vServer y cada vez que se den altas, modificaciones o bajas en la tabla Files.
