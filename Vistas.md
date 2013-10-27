@@ -50,7 +50,30 @@ Codigo HTML del template:
 
 En este caso la salida del controlador "{pedidos: resultado}", le será entregada al template para ser procesada y como puede verse se usa la sintaxys {{}} propia de handlebars para iterar por el contenido que hay en el elemento "pedidos":
 
-![handlebard](https://s3.amazonaws.com/cirrusjsassets/handlebars.png)
+```javascript
+<table class="table table-striped">
+    <thead>
+        <th>Cliente</th>
+        <th>Fecha</th>
+        <th>Valor</th>
+        <th>action</th>
+    </thead>
+    <tbody>
+        {{#each pedidos}}
+        <tr>
+            <td>{{cliente}}</td>
+            <td>{{fecha}}</td>
+            <td>{{valor}}</td>
+            <td id="cosa">
+                <a data-target="#myModal" href="/pedidos/{{id}}/edit" class="btn btn-primary btn-xs">Editar</a>
+                <a class="btn btn-default btn-xs delete_pedido" href="/pedidos/{{id}}" >Borrar</a>
+            </td>
+        </tr>
+        {{/each}}
+        
+    </tbody>
+</table>
+```
 
 ## Layouts
 
