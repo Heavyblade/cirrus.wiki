@@ -12,6 +12,7 @@ El propósito es abrir las aplicaciones desarrolladas sobre v7 para que puedan s
 * [Vistas](https://github.com/Heavyblade/cirrus/wiki/Vistas)
 * [Controllers](https://github.com/Heavyblade/cirrus/wiki/controllers)
 * [Sessiones](https://github.com/Heavyblade/cirrus/wiki/sessiones-y-cookies)
+* [Performance](https://github.com/Heavyblade/cirrus/wiki/performance)
 
 
 ## Instalación
