@@ -1,17 +1,17 @@
-Las vistas corresponde a archivos html asociados con acciones de controladores o archivos estáticos Javascript y Css,que siguen la siguiente estructura:
+Las vistas corresponde a archivos html asociados con acciones de controladores o archivos estáticos Javascript y Css, que siguen la siguiente estructura:
 
-### Convenciónes:
+### Convenciones:
 
 1. Dentro de views se almacenará una carpeta por cada controlador y dentro de esta carpeta un item por cada acción
 
-2. Dentro de la carpeta layout iran aquellos archivos html que servirán como layouts, los cuales tendrán como punto de inserción el texto "#yield"
+2. Dentro de la carpeta layout van aquellos archivos html que servirán como layouts o marcos, los cuales tendrán como punto de inserción el texto "#yield"
 
 3. Dentro de la carpeta "públic" se almacenan los archivos css y javascript que será servidos directamente sin necesidad de pasar por todo el esquema de rutas y controllers, simplemente se accede:
 
    * /public/javascripts/archivo.js
    * /public/css/archivo.css
 
-en el caso de la app de Demo vPedidos se vé asi:
+en el caso de la app de demo vPedidos se ve así:
 
 ![tree](https://s3.amazonaws.com/cirrusjsassets/tree.png)
 
@@ -19,7 +19,7 @@ en el caso de la app de Demo vPedidos se vé asi:
 
 ![handlebars](https://s3.amazonaws.com/cirrusjsassets/handlebars.png)
 
-Como se puede ver en el modo de edición en el tipo de archivo existe el tipo "template", esto implica que al momento de leer el codigo html para servirlo en lugar de servirlo directamente será pre-procesado usando [Handlebars](http://handlebarsjs.com/) lo que permite inducir el response JSON que sale del return de los controllers y procesar el archivo html como una plantilla, haciendo entonces el contenido HTMl dinámico, ejemplo:
+Como se puede ver en el modo de edición en el tipo de archivo existe el tipo "template", esto implica que al momento de leer el codigo html para servirlo en lugar de servirlo directamente será pre-procesado usando [Handlebars](http://handlebarsjs.com/) como template engine, lo que permite inducir el response JSON que sale del return de los controladores y procesar el archivo html como una plantilla, haciendo entonces el contenido HTMl dinámico, ejemplo:
 
 Codigo Javascript del controller
 ```javascript
@@ -64,20 +64,15 @@ En este caso la salida del controlador "{pedidos: resultado}", le será entregad
             <td>{{cliente}}</td>
             <td>{{fecha}}</td>
             <td>{{valor}}</td>
-            <td id="cosa">
-                <a data-target="#myModal" href="/pedidos/{{id}}/edit" class="btn btn-primary btn-xs">Editar</a>
-                <a class="btn btn-default btn-xs delete_pedido" href="/pedidos/{{id}}" >Borrar</a>
-            </td>
         </tr>
-        {{/each}}
-        
+        {{/each}}        
     </tbody>
 </table>
 ```
 
 ## Layouts
 
-Los layouts permiten reutilizar el marcos generales para tu aplicación web de tal forma que se mantenga el mismo contenido en barras de menú, barras laterales, footers, funcionalidades globales, etc. de esta forma el contenido proveniente del renderizado de la acción en particular será insertado dentro de un mismo marco.
+Los layouts permiten reutilizar marcos generales para tu aplicación web, de tal forma que se mantenga el mismo contenido en barras de menú, barras laterales, footers, funcionalidades globales, etc. de esta forma el contenido proveniente del renderizado de la acción en particular será insertado dentro de un mismo marco.
 
 #### instrucciones:
 
