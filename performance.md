@@ -12,9 +12,9 @@ Si bien Cirrus.js bien puede servir el HTML, JSON, js o CSS directamente de cara
 
 ## Cirrus.js vs vModApache:
 
-Como la comparación es inevitable aquí expongo nuestras consideraciones,lo primero sería indicar que ambos productos apuntan a scopes diferentes, Cirrus.js esta pensando para aplicaciones pequeñas o medianas, pues este server fue implementado con el objeto TCP de v7 que aunque muy funcional no tiene toda la flexibilidad necesaria para manejar concurrencia a alto nivel y los procesos de v7 no tiene capacidad de multi-hilo programable, así que Cirrus.js toma el enfoque de hacer fork, es decir, levantar varias veces el mismo procesos sobre varios puertos y con ello incrementar la capacidad de concurrencia.
+Como la comparación es inevitable aquí expongo nuestras consideraciones,lo primero sería indicar que ambos productos apuntan a scopes diferentes, Cirrus.js esta pensando para aplicaciones pequeñas o medianas, pues este server fue implementado con el objeto TCP de v7 que aunque muy funcional no tiene toda la flexibilidad necesaria para manejar concurrencia a alto nivel y los procesos de v7 no tiene capacidad de multi-hilo programable, así que Cirrus.js toma el enfoque de hacer algo similar a un fork, es decir, levantar varias veces el mismo procesos sobre varios puertos y con ello incrementar la capacidad de concurrencia.
 
-vModApache por su parte además de ser una implementación nativa sobre el servidor web Apache tiene la grandísima ventaja de contar con 2 importantes caracteristicas: caché y refresco terciario, por lo que correr vModApache con pre-fork sobre un vServer el tiempo de accesso a disco es minimizado por la cache y además esta se mantiene actualizada gracias al refresco terciario, con lo que pueden lograr esquemas muchos más robustos y por supuesto potentes.
+vModApache por su parte además de ser una implementación nativa sobre el servidor web Apache tiene la grandísima ventaja de contar con 2 importantes características: caché y refresco terciario, por lo que correr vModApache en worker sobre un vServer el tiempo de accesso a disco es minimizado por la cache y además esta se mantiene actualizada gracias al refresco terciario, con lo que pueden lograr esquemas muchos más robustos y por supuesto potentes.
 
 **pros y contras**
 
@@ -47,7 +47,7 @@ vModApache por su parte además de ser una implementación nativa sobre el servi
 **Contras:**
 * Accesso directo a procesos disponibles para web, al no haber un router o equivalente para proyectos grandes el mantenimiento de puntos de acceso puede ser complejo.
 * Aun tiene el label de "Beta".
-* Consume licencias adicionales del vServer y debe de ser detenido para que el vServer pueda actualizar instancias.
+* Consume licencias adicionales del vServer al ser una especie de "vClient".
 * No tiene acceso a cookies y sessiones.
 * Solo accesible para Niveles 3 o superior.
 * La edición del codigo HTML o JSON puede llegar a ser tediosa por manejar composición de cadenas en los procesos.
