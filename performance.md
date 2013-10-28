@@ -2,13 +2,12 @@ Para optimizar el performance http y poder construir una aplicación rápida Cir
 
 * Caché de rutas: las rutas solo se construyen en el primer request y de ahí en adelante solo se parsean.
 * HTML, Js y Css desde tablas en Memoria: Para que la lectura de los templates desde disco no sea un obstáculo  los templates y assets se sirve desde una tabla en memoria que toma los contenidos en disco y los cachea.
-* Cirrus Workers: Es la posibilidad de levantar Cirrus.js en varios puertos al mismo tiempo y mediante un load balancer aumentar la capacidad de concurrencia y dejar a Cirrus.js como un back-end server haciendo lo que mejor hace.
-
+* Cirrus Workers: Es la posibilidad de levantar Cirrus.js en varios puertos al mismo tiempo y mediante un load balancer aumentar la capacidad de concurrencia y dejar a Cirrus.js como un back-end.
 ## Importancia del Front-End HTTP Server:
 
 ![arquitectura](https://s3.amazonaws.com/cirrusjsassets/arquitectura.png)
 
-Si bien Cirrus.js puede servir el HTML, JSON, js o CSS directamente de cara a usuario, tanto por performance como por seguridad el esquema a recomendar es tener un web server como Apache o Nginx que le haga frente a internet, dado que estos servidores manejan mucho mejor la concurrencia, pueden mantener la conexiones por más tiempo, pueden usar gzip para enviar la data y otras muchas características que se les pueden afinar para mejorar tiempos de respuestas y la seguridad.
+Si bien Cirrus.js puede servir el HTML, JSON, js o CSS directamente de cara a usuario, tanto por performance como por seguridad el esquema a recomendar es tener un web server como Apache o Nginx que le haga frente a internet, dado que estos servidores manejan mucho mejor la concurrencia, pueden mantener la conexiones por más tiempo, pueden usar gzip para enviar la data y otras muchas características que se les pueden afinar para mejorar tiempos de respuestas y la seguridad, dejando a Cirrus.js en el backend.
 
 ## Cirrus.js vs vModApache:
 
