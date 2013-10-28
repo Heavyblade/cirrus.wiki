@@ -8,7 +8,7 @@ Para optimizar el performance http y poder construir una aplicación rápida Cir
 
 ![arquitectura](https://s3.amazonaws.com/cirrusjsassets/arquitectura.png)
 
-Si bien Cirrus.js puede servir el HTML, JSON, js o CSS directamente de cara a usuario, tanto por performance como por seguridad el esquema a recomendar es tener un web server como Apache o Nginx que le haga frente a internet, dado que estos servidores manejan mucho mejor la concurrencia, pueden mantener la conexiones por más tiempo, pueden usar gzip para enviar la data y otras muchas características que se les pueden afinar para mejorar tiempos de respuestas y la seguridad, dejando a Cirrus.js en el backend.
+Si bien Cirrus.js puede servir el HTML, JSON, js o CSS directamente de cara a usuario, tanto por performance como por seguridad el esquema a recomendar es tener un web server como Apache o Nginx que le haga frente a internet, dado que estos servidores manejan mucho mejor la concurrencia, Https, pueden mantener la conexiones por más tiempo, pueden usar gzip para enviar la data y otras muchas características que se les pueden afinar para mejorar tiempos de respuestas y la seguridad, dejando a Cirrus.js en el backend.
 
 ## Cirrus.js vs vModApache:
 
