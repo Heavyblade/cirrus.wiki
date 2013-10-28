@@ -8,8 +8,8 @@ Las vistas corresponde a archivos html asociados con acciones de controladores o
 
 3. Dentro de la carpeta "públic" se almacenan los archivos css y javascript que será servidos directamente sin necesidad de pasar por todo el esquema de rutas y controllers, simplemente se accede:
 
-   * /public/javascripts/archivo.js
-   * /public/css/archivo.css
+* /public/javascripts/archivo.js
+* /public/css/archivo.css
 
 en el caso de la app de demo vPedidos se ve así:
 
