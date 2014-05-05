@@ -28,3 +28,15 @@ busquedas:
 
 ## Indicando explicitamente los campos.
 
+Por defecto Cirrus.js mapeará todos los campos de la tabla de salida de la búsqueda o proceso, pero si solo necesitas ciertos campos puedes indicarlos explícitamente mediante el parametro **fields** separando los campos en comas.
+
+/my_busqueda.bus?fields=id,name,valor
+
+```javascript
+[{id: 1, name: 'primero', valor: 10}, {id: 2, name: 'segundo', valor: 20}, {id: 3, name: 'tercero', valor: 5}]
+```
+/my_proceso.pro?fields=id,clientes
+
+```javascript
+[{id: 1, clientes: 20}, {id: 2, clientes: 30}, {id: 3, clientes: 40}]
+```
