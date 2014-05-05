@@ -58,6 +58,10 @@ Si vas a desarrollar una AppWeb o un sitio web que vas a necesitar un servidor w
 
 No, vModApache es un modulo especializado para acceso a vServers desarrollado directamente por Velneo S.A y su función es mas parecida a las funcionalidades CGI; Cirrus.js por el contrarío pretende ser directamente un HTTP server orientado la creación de API's y que puede ser complementado con Nginx o Apache para obtener lo mejor de ambos mundos.
 
+#### Puede usarse Cirrus.js en el cloud de Velneo ?
+
+Si, para suscriptores los de velneo es posible usar un rango puertos TCP asignados a sus vServers en la nube, los cuales, entre otros propósitos, pueden usarse para servir web requests mediante Cirrus.js
+
 #### Consume Cirrus.js enganches al vServer?
 
 No, Cirrus.js corre directamente sobre las conexiones que permite el objeto TCP de v7 y no realiza una conexion VATP con el vServer.
