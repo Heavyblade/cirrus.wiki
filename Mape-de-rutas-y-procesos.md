@@ -16,7 +16,7 @@ Cuando una ruta se enlaza a un proceso, Cirrus.js instanciará dicho proceso en 
 Cuando una ruta se enlaza a una búsqueda, Cirrus.js instanciará la misma en 3er plano y le serán pasados todos los parámetros que se envíen en el query string, posteriormente será ejecutada y automáticamente Cirrus.js intentara mapear la lista de registros resultante de la búsqueda a JSON equivalente y este será devuelto en el response.
 
 
-## Como acceder a las procesos o búsquedas:
+### Como acceder a las procesos o búsquedas:
 
 Para acceder a tus procesos o búsquedas desde el navegador o debes añadir la extensión para ser explicitos en cuanto al recurso que se solicita:
 
@@ -26,7 +26,7 @@ procesos:
 busquedas:
 /mi_busqueda.bus
 
-## Indicando explicitamente los campos.
+### Indicando explicitamente los campos.
 
 Por defecto Cirrus.js mapeará todos los campos de la tabla de salida de la búsqueda o proceso, pero si solo necesitas ciertos campos puedes indicarlos explícitamente mediante el parametro **fields** separando los campos en comas.
 
