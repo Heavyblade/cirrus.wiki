@@ -1,3 +1,16 @@
 A partir de la versión 1.2 Cirrus.js es capaz de mapear rutas no solo a controladores sino tambien a objetos v7 Busqueda y Proceso:
 
-``
+```javascript
+	wApp.router.addRoutes({
+                   "GET /mi_proceso": "aliascaja/PROCESO",
+                   "GET /mi_busqueda"; "aliascaja/BUSQUEDA"
+        })
+```
+
+## Que sucede cuando un ruta es enlazada a un proceso:
+
+Cuando una ruta se enlaza a un proceso, Cirrus.js instanciará dicho proceso en 3er plano y le serán pasados todos los parámetros que se envíen en el query string, posteriormente será ejecutado; si el proceso tiene definida la variable **RESULT** el contenido de esta será entregado como respuesta, si dicha variable no esta definida o si su valor es una cadena vacia "" y el proceso tiene definida la salida como ficha o lista,  automáticamente Cirrus.js intentara mapear la lista de registros resultante del proceso a JSON equivalente y este será devuelto en el response.
+
+## Que sucede cuando un ruta es enlazada una búsqueda:
+
+Cuando una ruta se enlaza a una búsqueda, Cirrus.js instanciará la misma en 3er plano y le serán pasados todos los parámetros que se envíen en el query string, posteriormente será ejecutada y automáticamente Cirrus.js intentara mapear la lista de registros resultante de la búsqueda a JSON equivalente y este será devuelto en el response.
