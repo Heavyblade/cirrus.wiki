@@ -4,7 +4,7 @@ A partir de la versión 1.2 Cirrus.js es capaz de mapear rutas no solo a control
 	wApp.router.addRoutes({
                    "GET /mi_proceso.pro": "aliascaja/PROCESO",
                    "GET /mi_busqueda.bus"; "aliascaja/BUSQUEDA"
-        })
+     })
 ```
 
 ### Que sucede cuando un ruta es enlazada a un proceso:
