@@ -13,7 +13,7 @@ El propósito es permitir que aplicaciones de gestíon desarrolladas sobre v7 pa
 * [Vistas](https://github.com/Heavyblade/cirrus/wiki/Vistas)
 * [Sessiones](https://github.com/Heavyblade/cirrus/wiki/sessiones-y-cookies)
 * [Performance](https://github.com/Heavyblade/cirrus/wiki/performance)
-* [Mapeo de Procesos y Búsquedas](https://github.com/Heavyblade/cirrus/wiki/Mape-de-rutas-y-procesos)
+* [Mapeo de Procesos y Búsquedas](https://github.com/Heavyblade/cirrus/wiki/Mapeo-de-rutas-y-procesos)
 
 
 ## Instalación
