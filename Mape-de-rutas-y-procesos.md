@@ -2,8 +2,8 @@ A partir de la versión 1.2 Cirrus.js es capaz de mapear rutas no solo a control
 
 ```javascript
 	wApp.router.addRoutes({
-                   "GET /mi_proceso": "aliascaja/PROCESO",
-                   "GET /mi_busqueda"; "aliascaja/BUSQUEDA"
+                   "GET /mi_proceso.pro": "aliascaja/PROCESO",
+                   "GET /mi_busqueda.bus"; "aliascaja/BUSQUEDA"
         })
 ```
 
