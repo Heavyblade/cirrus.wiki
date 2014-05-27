@@ -58,3 +58,6 @@ string | Tipo |conversion |
 "1/12/12" | Date | 01/12/2012
 "1-12-12" | Date | 01/12/2012
 "2012/12/01" | Date | 01/12/2012
+"5/25/2014 9:05:34 PM" | DateTime | new Date(2014, 4, 25, 21, 5, 34)
+"Mon, 26 May 2014 02:05:34 GMT" | DateTime | new Date(2014, 4, 26, 2, 5, 34)
+""2014-05-26T02:25:07.850Z"" | DateTime | new Date(2014, 4, 26, 2, 25, 7) 
