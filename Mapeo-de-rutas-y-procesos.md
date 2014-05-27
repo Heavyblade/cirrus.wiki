@@ -40,3 +40,12 @@ Por defecto Cirrus.js mapeará todos los campos de la tabla de salida de la bús
 ```javascript
 [{id: 1, clientes: 20}, {id: 2, clientes: 30}, {id: 3, clientes: 40}]
 ```
+
+### Detección del tipo de dato y entrega al proceso o búsqueda.
+
+Cirrus.js intentará detectar el tipo de dato que viene en el parametro y realizará la conversion correspondiente antes de realizar la asignación al proceso o búsqueda:
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
