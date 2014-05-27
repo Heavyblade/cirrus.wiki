@@ -45,7 +45,7 @@ Por defecto Cirrus.js mapeará todos los campos de la tabla de salida de la bús
 
 Cirrus.js intentará detectar el tipo de dato que viene en el parametro y realizará la conversion correspondiente antes de realizar la asignación al proceso o búsqueda:
 
-string | Tipo |conversion | 
+string | Tipo detectado |conversion | 
 --- | --- | ---
 "12345" | integer | 12345
 "123,45" | float | 123.45
