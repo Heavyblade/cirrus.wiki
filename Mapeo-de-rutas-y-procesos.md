@@ -43,7 +43,7 @@ Por defecto Cirrus.js mapeará todos los campos de la tabla de salida de la bús
 
 ### Detección del tipo de dato y entrega al proceso o búsqueda.
 
-Cirrus.js intentará detectar el tipo de dato que viene en el parametro y realizará la conversion correspondiente antes de realizar la asignación al proceso o búsqueda:
+Cirrus.js automáticamente intentará detectar el tipo de dato que viene en los parametros y aplicará la conversión correspondiente antes de realizar la asignación al proceso o búsqueda:
 
 string | Tipo detectado |conversion | 
 --- | --- | ---
