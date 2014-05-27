@@ -45,7 +45,16 @@ Por defecto Cirrus.js mapeará todos los campos de la tabla de salida de la bús
 
 Cirrus.js intentará detectar el tipo de dato que viene en el parametro y realizará la conversion correspondiente antes de realizar la asignación al proceso o búsqueda:
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+string | conversion
+--- | ---
+"12345" | integer | 12345
+"123,45" | float | 123.45
+"123.45" | float | 123.45
+"112,890.90" | float | 112890.90
+"112.890,90" | float | 112890.90
+"true" | Boolean | true
+"01/12/2012" | Date |  01/12/2012
+"01-12-2012" | Date |  01/12/2012
+"1/12/12" | Date | 01/12/2012
+"1-12-12" | Date | 01/12/2012
+"2012/12/01" | Date | 01/12/2012
