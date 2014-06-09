@@ -21,9 +21,11 @@ Cuando una ruta se enlaza a una búsqueda, Cirrus.js instanciará la misma en 3e
 Para acceder a tus procesos o búsquedas desde el navegador o debes añadir la extensión para ser explicitos en cuanto al recurso que se solicita:
 
 procesos:
+
 /mi_proceso.pro
 
 busquedas:
+
 /mi_busqueda.bus
 
 ### Indicando explicitamente los campos.
