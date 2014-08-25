@@ -33,7 +33,7 @@ vModApache por su parte además de ser una implementación nativa sobre el servi
 **Contras:**
 * Proyecto joven aún no tiene muchas implementaciones o por lo menos no de manera pública, por lo que su estabilidad y robustes en producción están por ser probadas.
 * Solo podrá soportar HTTP 1.0, dado que las versiones 1.1 y superiores requieren de un uso más flexible y complejo del protocolo TCP y el objeto TCP de v7 no tiene dicha flexibilidad y probablemente nunca la tenga.
-* Al ser open-source su crecimiento y soporte depende del tiempo y voluntad de sus manteiners.
+* Al ser open-source su crecimiento y soporte depende del tiempo y voluntad de sus mantainers.
 
 ## vModApache
 
