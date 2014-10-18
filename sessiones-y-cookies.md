@@ -18,7 +18,7 @@ Si deseas que la session quede guardada por un cierto intervalo de tiempo en el 
 	wApp.usersController = {
 	createSession: function(params){
 		// Codigo dentro de un controlador
-		var date = new Date("2012-12-21")
+		var date = new Date(2014, 11, 31)  // valida hasta diciembre 31 de 2014
     	wApp.session.set("expires", date)
     }}
 ```
