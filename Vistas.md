@@ -70,9 +70,14 @@ En este caso la salida del controlador "{pedidos: resultado}", le será entregad
 </table>
 ```
 
-## Layouts
+## Layouts:
 
 Los layouts permiten reutilizar marcos generales para tu aplicación web, de tal forma que se mantenga el mismo contenido en barras de menú, barras laterales, footers, funcionalidades globales, etc. de esta forma el contenido proveniente del renderizado de la acción en particular será insertado dentro de un mismo marco.
+
+#### Handlebars helpers:
+
+Si deseas utilizar funciones personalizadas en tus plantillas handlebars, tambíen llamados [helpers](http://handlebarsjs.com/block_helpers.html) puedes escribirlos dentro de /app/helpers.js
+
 
 #### instrucciones:
 
