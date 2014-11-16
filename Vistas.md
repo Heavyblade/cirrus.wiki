@@ -90,3 +90,17 @@ Por defecto el layout a utilizar estará en "layouts/application" pero puede esp
 ## Renderizado:
 
 Cirrus.js almacena las vistas en la tabla Files de una forma estructurada pero para servirlos estos se pasan a una tabla en memoria con una estructura idéntica "Files_mem" desde donde serán leidas cada vez que se procese un request, esta tabla en memoria será llenada cada vez que inicie el vServer y cada vez que se den altas, modificaciones o bajas en la tabla Files.
+
+
+### XML:
+Si deseas servir datos en formato XML en lugar de JSON que es el formato por defecto, puedes usar la clase [vXMLWritter](http://velneo.es/info_v7_715_es/velneo_vdevelop_v7/scripts/clases/vxmlwriter/) de Velneo para construir el xml y guardarlo en un string, después en el return de la función incluyes dicho string en el key 'xml':
+
+```javascript
+wApp.pedidosController = {
+        index_xml: function(params) {
+                   // Tu lógica de negocios y construcción del xml aqui
+                   return({xml: resultado});
+        }
+
+}
+```
