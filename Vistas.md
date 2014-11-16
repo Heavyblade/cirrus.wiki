@@ -93,7 +93,7 @@ Cirrus.js almacena las vistas en la tabla Files de una forma estructurada pero p
 
 
 ### XML:
-Si deseas servir datos en formato XML en lugar de JSON que es el formato por defecto, puedes usar la clase [vXMLWritter](http://velneo.es/info_v7_715_es/velneo_vdevelop_v7/scripts/clases/vxmlwriter/) de Velneo para construir el xml y guardarlo en un string, después en el return de la función incluyes dicho string en el key 'xml':
+Si deseas servir datos en formato XML en lugar de JSON, puedes usar la clase [vXMLWritter](http://velneo.es/info_v7_715_es/velneo_vdevelop_v7/scripts/clases/vxmlwriter/) de Velneo para construir el xml y guardarlo en un string, después en el return del la acción del controlador incluyes dicho string en el key 'xml' y Cirrus.js entregará el response con los headers apropiados:
 
 ```javascript
 wApp.pedidosController = {
