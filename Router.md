@@ -43,7 +43,7 @@ esta declaración añadira automáticamente las siguientes rutas a tu aplicació
 * PUT /users/:id      	=> "usersController#update"
 * DELETE /users/:id   	=> "usersController#delete"
 
-## Peticiones con datos en el body
+### Peticiones con datos en el body
 
 Puedes realizar peticiones POST o PUT que incluyan datos como parte del la petición en el body en formato URL encoded standar, estos datos serán parseados y podrás acceder a ellos desde wApp.params.body
 
