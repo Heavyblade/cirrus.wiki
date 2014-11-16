@@ -43,23 +43,3 @@ Por defecto Cirrus.js mapeará todos los campos de la tabla de salida de la bús
 [{id: 1, clientes: 20}, {id: 2, clientes: 30}, {id: 3, clientes: 40}]
 ```
 
-### Detección del tipo de dato y entrega al proceso o búsqueda.
-
-Cirrus.js automáticamente intentará detectar el tipo de dato que viene en los parametros y aplicará la conversión correspondiente antes de realizar la asignación al proceso o búsqueda:
-
-string | Tipo detectado |conversion | 
---- | --- | ---
-"12345" | integer | 12345
-"123,45" | float | 123.45
-"123.45" | float | 123.45
-"112,890.90" | float | 112890.90
-"112.890,90" | float | 112890.90
-"true" | Boolean | true
-"01/12/2012" | Date |  new Date(2012, 12, 1)
-"01-12-2012" | Date |  new Date(2012, 12, 1)
-"1/12/12" | Date | new Date(2012, 12, 1)
-"1-12-12" | Date | new Date(2012, 12, 1)
-"2012/12/01" | Date | new Date(2012, 12, 1)
-"5/25/2014 9:05:34 PM" | DateTime | new Date(2014, 4, 25, 21, 5, 34)
-"Mon, 26 May 2014 02:05:34 GMT" | DateTime | new Date(2014, 4, 26, 2, 5, 34)
-""2014-05-26T02:25:07.850Z"" | DateTime | new Date(2014, 4, 26, 2, 25, 7) 
