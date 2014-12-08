@@ -1,9 +1,9 @@
 ### Nginx Setup
 
-# this is /etc/nginx/sites-available/pedidos
+### this is /etc/nginx/sites-available/pedidos
 
-# xxxxxxxxxxxx Install xxxxxxxxxxxxxxxxxxxxx
-#
+### xxxxxxxxxxxx Install xxxxxxxxxxxxxxxxxxxxx
+
 sudo add-apt-repository ppa:nginx/stable
 sudo apt-get update
 sudo apt-get install nginx
@@ -15,4 +15,4 @@ give it 755 rights
 chmod 755 -R /opt/www
 remove => rm /etc/nginx/sites-enabled/default
 sudo service nginx restart
-# xxxxxxxxxxxx   end   xxxxxxxxxxxxxxxxxxxxx
+### xxxxxxxxxxxx   end   xxxxxxxxxxxxxxxxxxxxx
