@@ -17,3 +17,12 @@ Dentro de la caja de objetos de Cirrus copia la carpeta "Cirrusjs" que tiene tod
 
 ![caja_datos](https://s3.amazonaws.com/cirrusjsassets/mapeo.png)
 
+### 4. Dale un lugar a Cirrus dentro de tu app.
+Ahora que ya tienes todos lo componentes puedes llamar la acción "CIRRUS_PANEL_PPAL" desde donde mejor te convenga y desde allí podras ejecutar la parte visual y de configuración de Cirrus.
+
+
+### 5. Descarga los archivos web.
+
+Finalmente, dado que Cirrus ahora no guarda sus archivos web dentro de la base de datos sino en un directorio externo deberás indicar en la configuraión, en donde esta este directorio, este directorio sigue las mismas convenciones que se describen en las [vistas](https://github.com/Heavyblade/cirrus/wiki/Vistas) solo que estas se aplican a una carpeta en disco en concreto, por ello Cirrus llega con una seria de templates y funcionalidades de base para que puedas iniciar tu desarrollo.
+![caja_datos](https://s3.amazonaws.com/cirrusjsassets/web.png)
+
