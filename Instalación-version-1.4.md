@@ -6,4 +6,9 @@ Copia la carpeta "Cirrusjs" dentro de la caja de datos de la solución a la que 
 
 ![caja_datos](https://s3.amazonaws.com/cirrusjsassets/caja_datos.png)
 
-## 2 
+## 2 exportar e importar carpeta de scripts.
+
+Exporta la carpeta scripts de la solución de cirrus core e importala de nuevo en tu proyecto, cuida que al importar de nuevo la estructura se mantenga pues al importar el vDevelop pondra los archivos dentro de una carpeta que representa la carpeta desde donde importaste, debe de quedar algo asi:
+
+![caja_datos](https://s3.amazonaws.com/cirrusjsassets/estructura.png)
+
