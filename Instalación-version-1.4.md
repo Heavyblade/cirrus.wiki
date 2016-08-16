@@ -24,9 +24,19 @@ Dentro de la caja de objetos de Cirrus copia la carpeta "Cirrusjs" que tiene tod
 Ahora que ya tienes todos lo componentes puedes llamar la acción "CIRRUS_PANEL_PPAL" desde donde mejor te convenga y desde allí podras ejecutar la parte visual y de configuración de Cirrus.
 
 
-### 5. Descarga los archivos web.
+### 5. Configura Cirrus.
+
+#### 5.1 Descarga los archivos web.
 
 Finalmente, dado que Cirrus ahora no guarda sus archivos web dentro de la base de datos sino en un directorio externo deberás indicar en la configuraión, en donde esta este directorio, este directorio sigue las mismas convenciones que se describen en las [vistas](https://github.com/Heavyblade/cirrus/wiki/Vistas) solo que estas se aplican a una carpeta en disco en concreto, por ello Cirrus llega con una seria de templates y funcionalidades de base para que puedas iniciar tu desarrollo.
 
 ![caja_datos](https://s3.amazonaws.com/cirrusjsassets/web.png)
+
+#### 5.2 Asigna contraseñas para CirrusDat y CirrusRest:
+
+Si compraste los plugins de CirrusDat o CirrusRest en el boton de "configurar" podrás configurar el valor de los tokens y contraseñas para el acceso al cliente de datos (CirrusDat) o el API rest (CirrusRest).
+
+
+
+![config](https://s3.amazonaws.com/cirrusjsassets/cirrus_config.png)
 
