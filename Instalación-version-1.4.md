@@ -19,20 +19,26 @@ Dentro de la caja de objetos de Cirrus copia la carpeta "Cirrusjs" que tiene tod
 
 ![caja_datos](https://s3.amazonaws.com/cirrusjsassets/mapeo.png)
 
-### 4. Dale un lugar a Cirrus dentro de tu app.
+### 4. Indica el nombre de las cajas de datos y de aplicación donde instalaste Cirrus.
+
+En el archivo cajas.js encuentras la configuración del nombre de las cajas donde reside cirrus, estos valores se tomaran de referencia dentro de la aplicación para la ejecución de procesos, carga de tablas, etc.
+
+![caja_datos](https://s3.amazonaws.com/cirrusjsassets/cajas.png)
+
+### 5. Dale un lugar a Cirrus dentro de tu app.
 
 Ahora que ya tienes todos lo componentes puedes llamar la acción "CIRRUS_PANEL_PPAL" desde donde mejor te convenga y desde allí podras ejecutar el componente visual y de configuración de Cirrus.
 
 
-### 5. Configura Cirrus.
+### 6. Configura Cirrus.
 
-#### 5.1 Descarga los archivos web.
+#### 6.1 Descarga los archivos web.
 
 Finalmente, dado que Cirrus ahora no guarda sus archivos web dentro de la base de datos sino en un directorio externo, deberás indicar en la configuraión en donde esta este directorio, este folder sigue las mismas convenciones que se describen en las [vistas](https://github.com/Heavyblade/cirrus/wiki/Vistas) solo que las mismas se aplican a una carpeta en disco en concreto, por ello Cirrus 1.4 se entrega con una serie de templates y funcionalidades de base para que puedas iniciar tu desarrollo.
 
 ![caja_datos](https://s3.amazonaws.com/cirrusjsassets/web.png)
  
-#### 5.2 Asigna contraseñas para CirrusDat y CirrusRest:
+#### 6.2 Asigna contraseñas para CirrusDat y CirrusRest:
 
 Si compraste los plugins de CirrusDat o CirrusRest en el boton de "configurar" podrás realizar sel set de los valores de los tokens y contraseñas para el acceso al cliente de datos (CirrusDat) o el API rest (CirrusRest).
 
