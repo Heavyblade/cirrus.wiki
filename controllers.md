@@ -41,10 +41,25 @@ wApp.usersController = {
 
 ### Autenticación (version >= 1.4)
 
-Si deseas añadir basic authentication a las acciones de de tu controladores puedes añadir un key "authentication"  con los siguientes parametros:
+Si deseas añadir basic authentication a las acciones de de tu controladores puedes añadir un key "authentication"  con los siguientes parámetros:
 
-* *all* => Puede ser true o false, para aplicar la autenticación a todas las acciones del controlador.
-* *actions* => Debe de ser un array que contenga las acciones que deseas que sean protegidas con autenticación.
-* *username* => usernamete para autenticar.
-* *password* => Contraseña para autenticat.
-* *namespace* => (opcional) un espacio para el cual será valido esta autenticación, util si deseas que 2 controllers tengan la misma autenticación o si deseas que un controller tenga unas claves y otro controller otras
+* **all** => Puede ser true o false, para aplicar la autenticación a todas las acciones del controlador.
+* **actions** => Debe de ser un array que contenga las acciones que deseas que sean protegidas con autenticación.
+* **username** => usernamete para autenticar.
+* **password** => Contraseña para autenticat.
+* **namespace** => (opcional) un espacio para el cual será valido esta autenticación, util si deseas que 2 controllers tengan la misma autenticación o si deseas que un controller tenga unas claves y otro controller otras.
+
+Una vez establecido el navegador automáticamente presentara un cuadro de dialogo solicitando el nombre de usuario y password para realizar la petición.
+
+ejemplo:
+
+```javascript
+wApp.usersController = {
+     authentication = {all: true, username: "juan", password: "123", namespace: "test"},
+     show: function(params) {
+            // El objeto params corresponderá a la salida de la función "before"
+            // params.hola => "mundo"
+     }
+}
+```
+
