@@ -21,3 +21,20 @@ wApp.usersController = {
 	}
 }
 ```
+
+### Filtros (version >= 1.4)
+
+Si deseas ejecutar una acción antes de que se ejecute el código del controlador puedes añadir un key "before" en el controller y la salida de esta función seran los parámetros de controlador, asi:
+
+```javascript
+wApp.usersController = {
+     show: function(params) {
+            // El objeto params corresponderá a la salida de la función "before"
+            // params.hola => "mundo"
+     },
+     before: function(params) {
+             params.hola = "mundo";
+             return(params);
+     }
+}
+```
