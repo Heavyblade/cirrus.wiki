@@ -76,3 +76,17 @@ wApp.usersController = {
 }
 ```
 
+
+### Headers personalizados (version >= 1.4):
+
+Si te es necesario enviar un header en particular con la respuesta te es posible asignar dicho valor desde el controlador usando la instrucción wApp.responseHeaders.set("Custom", "hello-world");
+
+```javascript
+wApp.usersController = {
+     show: function(params) {
+            wApp.responseHeaders.set("Custom", "hello-world");
+            return({hello: "world"});
+            // El navegador o cliente http recibirá un header llamado "Custom" con un valor "hello-world"
+     }
+}
+```
