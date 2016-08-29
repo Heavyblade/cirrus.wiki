@@ -38,3 +38,13 @@ wApp.usersController = {
      }
 }
 ```
+
+### Autenticación (version >= 1.4)
+
+Si deseas añadir basic authentication a las acciones de de tu controladores puedes añadir un key "authentication"  con los siguientes parametros:
+
+* all => Puede ser true o false, para aplicar la autenticación a todas las acciones del controlador.
+* actions => Debe de ser un array que contenga las acciones que deseas que sean protegidas con autenticación.
+* username => usernamete para autenticar.
+* password => Contraseña para autenticat.
+* namespace => (opcional) un espacio para el cual será valido esta autenticación, util si deseas que 2 controllers tengan la misma autenticación o si deseas que un controller tenga unas claves y otro controller otras
