@@ -64,3 +64,15 @@ wApp.usersController = {
 }
 ```
 
+```javascript
+wApp.usersController = {
+     authentication = {actions: ["show"], username: "juan", password: "123", namespace: "test"},
+     show: function(params) {
+            // La autenticación solo se revisara para la acción "show".
+            return({hello: "world"});
+     },
+     create: function(params) {},
+     delete: function(params) {}
+}
+```
+
