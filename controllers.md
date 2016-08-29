@@ -57,8 +57,9 @@ ejemplo:
 wApp.usersController = {
      authentication = {all: true, username: "juan", password: "123", namespace: "test"},
      show: function(params) {
-            // El objeto params corresponderá a la salida de la función "before"
-            // params.hola => "mundo"
+            // El código del controlador no será ejecutado a menos que el usuario entregue los datos
+            // de autenticación correctos.
+            return({hello: "world"});
      }
 }
 ```
