@@ -1,8 +1,10 @@
-Las vistas corresponde a archivos html asociados con acciones de controladores o archivos estáticos Javascript y Css, que siguen la siguiente estructura:
-
 ### Cambios version >= 1.4:
 
 Desde la version 1.4 de Cirrus las vistas y assets css y javascript no serán almacenados en tablas del vserver sino en un folder en disco que deberá ser configurado desde la UI cirrus, el resto de convenciones aquí citadas funcionan exactamente igual.
+
+----------------------------
+
+Las vistas corresponde a archivos html asociados con acciones de controladores o archivos estáticos Javascript y Css, que siguen la siguiente estructura:
 
 ### Convenciones:
 
