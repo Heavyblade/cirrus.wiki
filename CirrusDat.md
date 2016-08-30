@@ -59,3 +59,7 @@ Si el proceso tiene salida ficha o lista, CirrusDat cargará un grid con dichos 
 ### Ejecución de búsquedas:
 
 La ejecución de búsquedas sigue los mismos lineamientos que la ejecución de procesos, podrás asignar variables de entrada y el resultado de la búsqueda se mostrara en un grid con todas las funcionalidades.
+
+### Exportación a Excel:
+
+Una funcionalidad diferenciadora de CirrusDat es la exportación a excel, podrás exportar el contenido actual de la rejilla seleccionada a un archivo xls con un rendimiento optimo.
