@@ -1,5 +1,7 @@
 Para la version 1.4 de cirrus.js esta se hicieron esfuerzos para que fuera fácil de embeber dentro de otras aplicaciones v7 sin usar el sistema de herencia que soporta velneo v7, para ello deben copiarse sus componentes desde la solución de Cirrus.js hacia la solución de destino, en el siguiente orden:
 
+**Nota:** Para instalar Cirrus.js 1.4 deberás contar con un vServer 7.19 o superior.
+
 ### 1. Pasar carpeta de datos:
 
 Copia la carpeta "Cirrusjs" que esta dentro de la caja de datos hacia la caja de datos de tu solución, asi copiaras las tablas, procesos y variables que componen la parte de datos de Cirrus.
