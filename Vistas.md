@@ -10,9 +10,11 @@ Las vistas corresponde a archivos html asociados con acciones de controladores o
 
 1. Dentro de views se almacenará una carpeta por cada controlador y dentro de esta carpeta un item por cada acción
 
-2. Dentro de la carpeta layout van aquellos archivos html que servirán como layouts o marcos, los cuales tendrán como punto de inserción el texto "#yield"
+2. (Version >= 1.4): En las vistas los archivos que serán templates a procesar pro handlebars terminaran en *.html.hbs, si terminan solo en *.html el motor de renderizado solo tomará la información y la servirá tal cual esta en el archivo.
 
-3. Dentro de la carpeta "públic" se almacenan los archivos css y javascript que será servidos directamente sin necesidad de pasar por todo el esquema de rutas y controllers, simplemente se accede:
+3. Dentro de la carpeta layout van aquellos archivos html que servirán como layouts o marcos, los cuales tendrán como punto de inserción el texto "#yield"
+
+4. Dentro de la carpeta "públic" se almacenan los archivos css y javascript que será servidos directamente sin necesidad de pasar por todo el esquema de rutas y controllers, simplemente se accede:
 
 * /public/javascripts/archivo.js
 * /public/css/archivo.css
