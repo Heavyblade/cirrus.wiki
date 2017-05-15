@@ -2,6 +2,8 @@ Para la version 1.4 de cirrus.js esta se hicieron esfuerzos para que fuera fáci
 
 **Nota:** Para instalar Cirrus.js 1.4 deberás contar con un vServer 7.19 o superior.
 
+Si deseas ver la ejecución de estos pasos en vide puedes ir ![aqui](https://www.youtube.com/watch?v=TM9o7nwIKaQ)
+
 ### 1. Pasar carpeta de datos:
 
 Copia la carpeta "Cirrusjs" que esta dentro de la caja de datos hacia la caja de datos de tu solución, asi copiaras las tablas, procesos y variables que componen la parte de datos de Cirrus.
