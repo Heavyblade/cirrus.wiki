@@ -5,17 +5,17 @@ Al igual que en el modelo MVC, los controladores son los mediadores entre las pe
 
 ### Crear controladores:
 
-Para definir el controlador debes de añadir a wApp un objeto javascript con el nombre del controlador seguido de "Controller", dentro de el definiras metodos que contendran la lógica de negocios y que tendrán acceso a la lista de parametros de la petición y finalmente el objeto JSON que representa la respuesta.
+Para definir el controlador debes de añadir a wApp un objeto javascript con el nombre del controlador seguido de "Controller", dentro de el definiras metodos que contendran la lógica de negocios y que tendrán acceso a la lista de parametros de la petición y la petición misma, finalmente el controlador debe retornar objeto JSON que representa la respuesta.
 
 Definición del controlador
 
 ```javascript
 wApp.usersController = {
-	index: function(params){
+	index: function(params, request){
 		// tu lógica
 		return(algun_objeto_json);
 	},
-	show: function(params){
+	show: function(params, request){
 		// tu lógica
 		return(algun_objeto_json);
 	}
